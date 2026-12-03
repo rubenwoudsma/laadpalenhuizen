@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T03:28:06.855557+00:00",
+  "generated_at": "2026-12-03T08:10:23.943226+00:00",
   "input_schema_version": 5,
   "legacy_profile_fallback": false,
   "coverage": {
@@ -15,7 +15,7 @@
     "comparison_ready": 50,
     "comparison_ready_pct": 27.3,
     "fully_reliable_locations": 41,
-    "available_snapshot": 105
+    "available_snapshot": 156
   },
   "connector_coverage": {
     "total_profiles": 201,
@@ -45,6 +45,18 @@
         "count": 10,
         "examples": [
           {
+            "id": "A895DB65-C43F-41E5-9E5A-B2A7BF486622",
+            "name": "TNLP015462 - Westkade 429, Huizen",
+            "address": "429 Westkade, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 17.0,
+            "evse_ids": [
+              "NL*PCB*ETNLP015462*1",
+              "NL*PCB*ETNLP015462*2"
+            ]
+          },
+          {
             "id": "D4EE9048-9A18-4E45-9922-2E97B55D08EA",
             "name": "TNLP015015 - Draaikom 41, Huizen",
             "address": "41 Draaikom, Huizen",
@@ -57,27 +69,15 @@
             ]
           },
           {
-            "id": "73E0BEE5-30B4-46FB-9FDE-A8051225B632",
-            "name": "TNLP015435 - Opperweg 2, Huizen",
-            "address": "2 Opperweg, Huizen",
+            "id": "DD2535EC-702E-42F9-A9B3-FF86F1C7356E",
+            "name": "TNLP015368 - Westkade 87, Huizen",
+            "address": "87 Westkade, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 17.0,
             "evse_ids": [
-              "NL*PCB*ETNLP015435*1",
-              "NL*PCB*ETNLP015435*2"
-            ]
-          },
-          {
-            "id": "A895DB65-C43F-41E5-9E5A-B2A7BF486622",
-            "name": "TNLP015462 - Westkade 429, Huizen",
-            "address": "429 Westkade, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 17.0,
-            "evse_ids": [
-              "NL*PCB*ETNLP015462*1",
-              "NL*PCB*ETNLP015462*2"
+              "NL*PCB*ETNLP015368*1",
+              "NL*PCB*ETNLP015368*2"
             ]
           },
           {
@@ -121,39 +121,27 @@
         "count": 110,
         "examples": [
           {
-            "id": "3C303496-1D28-45E8-ADEF-08CE5E3CB448",
-            "name": "PP005089 - Lindenlaan 30, Huizen",
-            "address": "30 Lindenlaan, Huizen",
+            "id": "664BFFDC-E933-4ACA-8BAC-F631FD391916",
+            "name": "PP002054 - Kruin 45, Huizen",
+            "address": "45 Kruin, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 11.0,
             "evse_ids": [
-              "NL*PCB*EPP005089*1",
-              "NL*PCB*EPP005089*2"
+              "NL*PCB*EPP002054*1",
+              "NL*PCB*EPP002054*2"
             ]
           },
           {
-            "id": "565B3EA4-0688-4B82-96C3-9B67C1AF678F",
-            "name": "TNLP008178 - Damwand 226, Huizen",
-            "address": "226 Damwand, Huizen",
+            "id": "664BFFDC-E933-4ACA-8BAC-F631FD391916",
+            "name": "PP002054 - Kruin 45, Huizen",
+            "address": "45 Kruin, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 17.0,
             "evse_ids": [
-              "NL*PCB*ETNLP008178*1",
-              "NL*PCB*ETNLP008178*2"
-            ]
-          },
-          {
-            "id": "D4EE9048-9A18-4E45-9922-2E97B55D08EA",
-            "name": "TNLP015015 - Draaikom 41, Huizen",
-            "address": "41 Draaikom, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 17.0,
-            "evse_ids": [
-              "NL*PCB*ETNLP015015*1",
-              "NL*PCB*ETNLP015015*2"
+              "NL*PCB*ETNLP007772*1",
+              "NL*PCB*ETNLP007772*2"
             ]
           },
           {
@@ -169,15 +157,27 @@
             ]
           },
           {
-            "id": "6F84214D-7643-447C-9834-03D34DF13F1A",
-            "name": "PP005193 - Zomerkade 2, Huizen",
-            "address": "2 Zomerkade, Huizen",
+            "id": "6CC8E58B-F409-43E8-BCF7-DFE7245EA467",
+            "name": "TNLP009061 - Kerkstraat 68, Huizen",
+            "address": "68 Kerkstraat, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 17.0,
+            "evse_ids": [
+              "NL*PCB*ETNLP009061*1",
+              "NL*PCB*ETNLP009061*2"
+            ]
+          },
+          {
+            "id": "61F71EF1-E7A2-435A-9C80-BD385A7B9916",
+            "name": "TNLP005942 - IJsselmeerstraat 76, Huizen",
+            "address": "76 IJsselmeerstraat, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 11.0,
             "evse_ids": [
-              "NL*PCB*EPP005193*1",
-              "NL*PCB*EPP005193*2"
+              "NL*PCB*ETNLP005942*1",
+              "NL*PCB*ETNLP005942*2"
             ]
           }
         ]
@@ -188,15 +188,39 @@
         "count": 20,
         "examples": [
           {
-            "id": "1961",
-            "name": "Shell Recharge NL Alaskastroom 13",
-            "address": "Alaskastroom 13, Huizen",
+            "id": "656",
+            "name": "Shell Recharge NL Gems 44",
+            "address": "Gems 44, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 11.0,
+            "evse_ids": [
+              "NL*UB2*E726*1",
+              "NL*UB2*E726*2"
+            ]
+          },
+          {
+            "id": "1418",
+            "name": "Shell Recharge NL Zomerkade 90",
+            "address": "Zomerkade 90, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 22.0,
             "evse_ids": [
-              "NL*UB2*E10021032",
-              "NL*UB2*E10024605"
+              "NL*UB2*E10020704",
+              "NL*UB2*E10026198"
+            ]
+          },
+          {
+            "id": "2378",
+            "name": "Shell Recharge NL Moeflon 31",
+            "address": "Moeflon 31, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 22.0,
+            "evse_ids": [
+              "NL*UB2*E10025806",
+              "NL*UB2*E10076049"
             ]
           },
           {
@@ -212,39 +236,15 @@
             ]
           },
           {
-            "id": "2419",
-            "name": "Shell Recharge NL Edelhert 2",
-            "address": "Edelhert 2, Huizen",
+            "id": "1108",
+            "name": "Shell Recharge NL Monnickskamp 3",
+            "address": "Monnickskamp 3, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 22.0,
             "evse_ids": [
-              "NL*UB2*E10034545",
-              "NL*UB2*E10061470"
-            ]
-          },
-          {
-            "id": "137",
-            "name": "Shell Recharge NL Augustinuslaan 23",
-            "address": "Augustinuslaan 23, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 11.0,
-            "evse_ids": [
-              "NL*UB2*E208*1",
-              "NL*UB2*E208*2"
-            ]
-          },
-          {
-            "id": "1755",
-            "name": "Shell Recharge NL Graaf Wichman 10",
-            "address": "Graaf Wichman 10, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 22.0,
-            "evse_ids": [
-              "NL*UB2*E10034353",
-              "NL*UB2*E10040442"
+              "NL*UB2*E10008528",
+              "NL*UB2*E10045974"
             ]
           }
         ]
@@ -365,15 +365,15 @@
     },
     {
       "reason": "PARKING_TIME",
-      "count": 13,
-      "connector_profiles": 13,
-      "quote_occurrences": 91
+      "count": 14,
+      "connector_profiles": 14,
+      "quote_occurrences": 97
     },
     {
       "reason": "TARIFF_RESTRICTIONS",
-      "count": 12,
-      "connector_profiles": 12,
-      "quote_occurrences": 72
+      "count": 13,
+      "connector_profiles": 13,
+      "quote_occurrences": 78
     }
   ],
   "official_sources": {
@@ -399,7 +399,7 @@
   },
   "pricing_rule_verification": {
     "mode": "daily_verified_fail_closed",
-    "checked_at": "2026-12-02T03:27:53.122640+00:00",
+    "checked_at": "2026-12-03T08:10:10.483649+00:00",
     "all_ok": false,
     "disabled_rules": [
       "anwb_free",
@@ -748,8 +748,8 @@
     ]
   },
   "freshness": {
-    "older_than_24h": 18,
-    "older_than_7d": 8,
+    "older_than_24h": 20,
+    "older_than_7d": 11,
     "older_than_30d": 8,
     "missing_or_invalid_timestamp": 0,
     "stale_locations_over_7d": [
@@ -762,7 +762,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-07-31T13:43:40Z",
-        "age_days": 123.6
+        "age_days": 124.8
       },
       {
         "id": "74ac2267-f060-4c21-a3fd-483702b00a19",
@@ -773,7 +773,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-07-31T12:44:41Z",
-        "age_days": 123.6
+        "age_days": 124.8
       },
       {
         "id": "50cf8798-1841-4b66-8f8c-86c43af6dfea",
@@ -784,7 +784,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-07-31T14:36:10Z",
-        "age_days": 123.5
+        "age_days": 124.7
       },
       {
         "id": "34843d4c-9b13-4531-baab-9fe02ea9adef",
@@ -795,7 +795,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T08:53:12Z",
-        "age_days": 120.8
+        "age_days": 122.0
       },
       {
         "id": "691343b7-cb61-4117-9d42-db44ceb4ba32",
@@ -806,7 +806,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T07:46:28Z",
-        "age_days": 120.8
+        "age_days": 122.0
       },
       {
         "id": "715d923d-4113-4e5a-8c20-7c41a9b78227",
@@ -817,7 +817,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T09:49:33Z",
-        "age_days": 120.7
+        "age_days": 121.9
       },
       {
         "id": "bf31193a-a87d-4be2-9d01-ee43886b92f4",
@@ -828,7 +828,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T10:50:26Z",
-        "age_days": 120.7
+        "age_days": 121.9
       },
       {
         "id": "6c715014-aa5e-46e6-9aab-4da426e6b9f2",
@@ -839,7 +839,40 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T12:12:52Z",
-        "age_days": 120.6
+        "age_days": 121.8
+      },
+      {
+        "id": "91093682",
+        "address": "Professor Brouwerlaan 37, Blaricum",
+        "operator": "50five",
+        "party_id": "505",
+        "statuses": [
+          "AVAILABLE"
+        ],
+        "last_updated": "2026-11-25T11:41:38Z",
+        "age_days": 7.9
+      },
+      {
+        "id": "91203264",
+        "address": "Botterstraat 47, Huizen",
+        "operator": "50five",
+        "party_id": "505",
+        "statuses": [
+          "AVAILABLE"
+        ],
+        "last_updated": "2026-11-25T12:18:14Z",
+        "age_days": 7.8
+      },
+      {
+        "id": "91149385",
+        "address": "Nieuwe Bussummerweg 242, Huizen",
+        "operator": "50five",
+        "party_id": "505",
+        "statuses": [
+          "UNKNOWN"
+        ],
+        "last_updated": "2026-11-25T11:56:06Z",
+        "age_days": 7.8
       }
     ]
   },
@@ -879,11 +912,10 @@
             "operator": "E-Flux by Road",
             "party_id": "EFL",
             "statuses": [
-              "AVAILABLE",
-              "CHARGING"
+              "AVAILABLE"
             ],
             "available": true,
-            "last_updated": "2026-12-01T20:11:34.632Z",
+            "last_updated": "2026-12-02T17:33:22.379Z",
             "evse_ids": [
               "NL*EFL*EV3893250*C1",
               "NL*EFL*EV6652420*C1"
@@ -907,10 +939,10 @@
             "party_id": "LDL",
             "statuses": [
               "AVAILABLE",
-              "OUTOFORDER"
+              "CHARGING"
             ],
             "available": true,
-            "last_updated": "2026-12-01T16:30:30Z",
+            "last_updated": "2026-12-03T08:06:30Z",
             "evse_ids": [
               "NL*LDL*E00000263",
               "NL*LDL*E00000319",
@@ -928,10 +960,11 @@
             "statuses": [
               "AVAILABLE",
               "CHARGING",
+              "INOPERATIVE",
               "OUTOFORDER"
             ],
             "available": true,
-            "last_updated": "2026-12-02T00:13:03Z",
+            "last_updated": "2026-12-03T08:08:24Z",
             "evse_ids": [
               "NL*LDL*E00000339",
               "NL*LDL*E00000340",
@@ -948,10 +981,10 @@
             "party_id": "LDL",
             "statuses": [
               "AVAILABLE",
-              "OUTOFORDER"
+              "CHARGING"
             ],
             "available": true,
-            "last_updated": "2026-12-01T16:29:22Z",
+            "last_updated": "2026-12-03T07:05:56Z",
             "evse_ids": [
               "NL*LDL*E00000375",
               "NL*LDL*E00000376",
@@ -967,12 +1000,12 @@
             "operator": "Lidl",
             "party_id": "LDL",
             "statuses": [
-              "AVAILABLE",
+              "CHARGING",
               "INOPERATIVE",
               "OUTOFORDER"
             ],
-            "available": true,
-            "last_updated": "2026-12-01T16:48:53Z",
+            "available": false,
+            "last_updated": "2026-12-03T08:06:42Z",
             "evse_ids": [
               "NL*LDL*E00000352",
               "NL*LDL*E00000366",
@@ -994,40 +1027,6 @@
         "reason": "same_operator_multiple_records",
         "locations": [
           {
-            "id": "6c9f31ee-b0ff-4e8f-8434-9f2d1294162c",
-            "name": "Lidl Huizen",
-            "operator": "Lidl",
-            "party_id": "LDL",
-            "statuses": [
-              "AVAILABLE",
-              "INOPERATIVE"
-            ],
-            "available": true,
-            "last_updated": "2026-12-01T14:09:42Z",
-            "evse_ids": [
-              "NL*LDL*E00000148",
-              "NL*LDL*E00000149",
-              "NL*LDL*E00000150",
-              "NL*LDL*E00000283",
-              "NL*LDL*E00000285"
-            ]
-          },
-          {
-            "id": "0f9c8ed2-d85f-45d5-a907-502aba2ba249",
-            "name": "Lidl Huizen",
-            "operator": "Lidl",
-            "party_id": "LDL",
-            "statuses": [
-              "INOPERATIVE"
-            ],
-            "available": false,
-            "last_updated": "2026-12-01T20:00:08Z",
-            "evse_ids": [
-              "NL*LDL*E00000286",
-              "NL*LDL*E00000288"
-            ]
-          },
-          {
             "id": "eb8361f7-ea8f-42c0-a2ac-89a1177d5426",
             "name": "Lidl HUIZEN",
             "operator": "Lidl",
@@ -1036,10 +1035,46 @@
               "AVAILABLE"
             ],
             "available": true,
-            "last_updated": "2026-12-01T11:54:15Z",
+            "last_updated": "2026-12-01T15:55:53Z",
             "evse_ids": [
               "NL*LDL*E00000280",
               "NL*LDL*E00000282"
+            ]
+          },
+          {
+            "id": "0f9c8ed2-d85f-45d5-a907-502aba2ba249",
+            "name": "Lidl Huizen",
+            "operator": "Lidl",
+            "party_id": "LDL",
+            "statuses": [
+              "AVAILABLE",
+              "INOPERATIVE"
+            ],
+            "available": true,
+            "last_updated": "2026-12-03T06:00:31Z",
+            "evse_ids": [
+              "NL*LDL*E00000286",
+              "NL*LDL*E00000288"
+            ]
+          },
+          {
+            "id": "6c9f31ee-b0ff-4e8f-8434-9f2d1294162c",
+            "name": "Lidl Huizen",
+            "operator": "Lidl",
+            "party_id": "LDL",
+            "statuses": [
+              "AVAILABLE",
+              "CHARGING",
+              "INOPERATIVE"
+            ],
+            "available": true,
+            "last_updated": "2026-12-03T07:30:34Z",
+            "evse_ids": [
+              "NL*LDL*E00000148",
+              "NL*LDL*E00000149",
+              "NL*LDL*E00000150",
+              "NL*LDL*E00000283",
+              "NL*LDL*E00000285"
             ]
           }
         ]
@@ -1054,6 +1089,22 @@
         "reason": "same_operator_multiple_records",
         "locations": [
           {
+            "id": "774bff50-4fbc-4ac4-a1df-67d4d4eb77c8",
+            "name": "PP002058 - Schipbeek 1, Huizen",
+            "operator": "TotalEnergies",
+            "party_id": "TCB",
+            "statuses": [
+              "AVAILABLE",
+              "CHARGING"
+            ],
+            "available": true,
+            "last_updated": "2026-12-03T07:20:42Z",
+            "evse_ids": [
+              "NL*TCB*EPP002058*1",
+              "NL*TCB*EPP002058*2"
+            ]
+          },
+          {
             "id": "F32F5D72-5387-4DF8-8445-F1CCECC42E23",
             "name": "TNLP007370 - Schipbeek 1, Huizen",
             "operator": "TotalEnergies",
@@ -1062,25 +1113,10 @@
               "AVAILABLE"
             ],
             "available": true,
-            "last_updated": "2026-12-01T08:11:28Z",
+            "last_updated": "2026-12-03T00:40:53Z",
             "evse_ids": [
               "NL*PCB*ETNLP007370*1",
               "NL*PCB*ETNLP007370*2"
-            ]
-          },
-          {
-            "id": "774bff50-4fbc-4ac4-a1df-67d4d4eb77c8",
-            "name": "PP002058 - Schipbeek 1, Huizen",
-            "operator": "TotalEnergies",
-            "party_id": "TCB",
-            "statuses": [
-              "CHARGING"
-            ],
-            "available": false,
-            "last_updated": "2026-12-01T18:02:41Z",
-            "evse_ids": [
-              "NL*TCB*EPP002058*1",
-              "NL*TCB*EPP002058*2"
             ]
           }
         ]
@@ -1104,7 +1140,7 @@
               "CHARGING"
             ],
             "available": true,
-            "last_updated": "2026-12-01T11:09:12Z",
+            "last_updated": "2026-12-01T11:09:41Z",
             "evse_ids": [
               "NL505E1234766701*1",
               "NL505E1234767111*1",
@@ -1137,7 +1173,7 @@
     "recomputed_stats": {
       "total": 183,
       "connector_profiles": 201,
-      "available_snapshot": 105,
+      "available_snapshot": 156,
       "comparison_ready": 50,
       "decision_ready": 41,
       "indicative_only": 9,
@@ -1198,7 +1234,7 @@
       "severity": "medium",
       "category": "freshness",
       "title": "Locatiestatus ouder dan zeven dagen",
-      "count": 8
+      "count": 11
     },
     {
       "severity": "medium",
