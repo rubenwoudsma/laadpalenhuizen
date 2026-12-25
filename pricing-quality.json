@@ -1,61 +1,49 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T14:18:59.668736+00:00",
+  "generated_at": "2026-12-25T14:15:50.117462+00:00",
   "input_schema_version": 5,
   "legacy_profile_fallback": false,
   "coverage": {
-    "total_locations": 182,
-    "connector_profiles": 199,
-    "reliable_locations": 41,
-    "reliable_locations_pct": 22.5,
+    "total_locations": 179,
+    "connector_profiles": 196,
+    "reliable_locations": 37,
+    "reliable_locations_pct": 20.7,
     "indicative_locations": 9,
-    "indicative_locations_pct": 4.9,
-    "insufficient_locations": 132,
-    "insufficient_locations_pct": 72.5,
-    "comparison_ready": 50,
-    "comparison_ready_pct": 27.5,
-    "fully_reliable_locations": 41,
-    "available_snapshot": 147
+    "indicative_locations_pct": 5.0,
+    "insufficient_locations": 133,
+    "insufficient_locations_pct": 74.3,
+    "comparison_ready": 46,
+    "comparison_ready_pct": 25.7,
+    "fully_reliable_locations": 37,
+    "available_snapshot": 142
   },
   "connector_coverage": {
-    "total_profiles": 199,
-    "reliable": 43,
+    "total_profiles": 196,
+    "reliable": 39,
     "indicative": 9,
-    "insufficient": 147,
-    "reliable_pct": 21.6,
-    "indicative_pct": 4.5,
-    "insufficient_pct": 73.9
+    "insufficient": 148,
+    "reliable_pct": 19.9,
+    "indicative_pct": 4.6,
+    "insufficient_pct": 75.5
   },
   "direct_payment": {
-    "known_profiles": 54,
+    "known_profiles": 55,
     "priced_profiles": 44,
-    "priced_pct_of_known": 81.5,
+    "priced_pct_of_known": 80.0,
     "rankable_profiles": 31,
-    "rankable_pct_of_known": 57.4,
+    "rankable_pct_of_known": 56.4,
     "reliable_profiles": 31,
     "indicative_profiles": 0,
     "excluded_profiles": 13,
     "ndw_priced_profiles": 24,
     "official_cpo_priced_profiles": 20,
-    "supported_unpriced_profiles": 10,
+    "supported_unpriced_profiles": 11,
     "unpriced_by_operator": [
       {
         "party_id": "TCB",
         "operator": "TotalEnergies",
-        "count": 10,
+        "count": 11,
         "examples": [
-          {
-            "id": "6A66B86E-AD13-4E51-AEE5-0737F823B31D",
-            "name": "TNLP015474 - Graaf Floris 2, Huizen",
-            "address": "2 Graaf Floris, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 17.0,
-            "evse_ids": [
-              "NL*PCB*ETNLP015474*1",
-              "NL*PCB*ETNLP015474*2"
-            ]
-          },
           {
             "id": "73E0BEE5-30B4-46FB-9FDE-A8051225B632",
             "name": "TNLP015435 - Opperweg 2, Huizen",
@@ -69,15 +57,27 @@
             ]
           },
           {
-            "id": "A2944F91-BB1C-46A0-8B5C-2CD31FA21F58",
-            "name": "TNLP034032 - Godelinde 53, Huizen",
-            "address": "53 Godelinde, Huizen",
+            "id": "69D6C52B-A520-491D-934F-230769276C3B",
+            "name": "TNLP015017 - Blaricummerstraat 12, Huizen",
+            "address": "12 Blaricummerstraat, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
-            "power_kw": 13.0,
+            "power_kw": 17.0,
             "evse_ids": [
-              "NL*PCB*ETNLP034032*1",
-              "NL*PCB*ETNLP034032*2"
+              "NL*PCB*ETNLP015017*1",
+              "NL*PCB*ETNLP015017*2"
+            ]
+          },
+          {
+            "id": "6A66B86E-AD13-4E51-AEE5-0737F823B31D",
+            "name": "TNLP015474 - Graaf Floris 2, Huizen",
+            "address": "2 Graaf Floris, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 17.0,
+            "evse_ids": [
+              "NL*PCB*ETNLP015474*1",
+              "NL*PCB*ETNLP015474*2"
             ]
           },
           {
@@ -109,75 +109,75 @@
     ]
   },
   "base_pricing": {
-    "known_profiles": 70,
-    "known_pct": 35.2,
-    "specific_profiles": 70,
-    "specific_pct": 35.2,
-    "unknown_profiles": 129,
+    "known_profiles": 66,
+    "known_pct": 33.7,
+    "specific_profiles": 66,
+    "specific_pct": 33.7,
+    "unknown_profiles": 130,
     "unknown_by_operator": [
       {
         "party_id": "TCB",
         "operator": "TotalEnergies",
-        "count": 109,
+        "count": 110,
         "examples": [
           {
-            "id": "80103CB1-D035-4F6E-A87B-D4C7415D9E1C",
-            "name": "PP005563 - Omroeplaan 7, Huizen",
-            "address": "7 Omroeplaan, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 11.0,
-            "evse_ids": [
-              "NL*PCB*EPP005563*1",
-              "NL*PCB*EPP005563*2"
-            ]
-          },
-          {
-            "id": "6A66B86E-AD13-4E51-AEE5-0737F823B31D",
-            "name": "TNLP015474 - Graaf Floris 2, Huizen",
-            "address": "2 Graaf Floris, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 17.0,
-            "evse_ids": [
-              "NL*PCB*ETNLP015474*1",
-              "NL*PCB*ETNLP015474*2"
-            ]
-          },
-          {
-            "id": "73E0BEE5-30B4-46FB-9FDE-A8051225B632",
-            "name": "TNLP015435 - Opperweg 2, Huizen",
-            "address": "2 Opperweg, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 17.0,
-            "evse_ids": [
-              "NL*PCB*ETNLP015435*1",
-              "NL*PCB*ETNLP015435*2"
-            ]
-          },
-          {
-            "id": "1F1C11F0-477D-49CE-8F03-7BD8F6816721",
-            "name": "TNLP008904 - Hoofdweg 83, Huizen",
-            "address": "83 Hoofdweg, Huizen",
+            "id": "9C8D95C5-7976-4BAB-B960-AF3B98B0B4F2",
+            "name": "TNLP008749 - Westkade 357, Huizen",
+            "address": "357 Westkade, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 14.0,
             "evse_ids": [
-              "NL*PCB*ETNLP008904*1",
-              "NL*PCB*ETNLP008904*2"
+              "NL*PCB*ETNLP008749*1",
+              "NL*PCB*ETNLP008749*2"
             ]
           },
           {
-            "id": "A2944F91-BB1C-46A0-8B5C-2CD31FA21F58",
-            "name": "TNLP034032 - Godelinde 53, Huizen",
-            "address": "53 Godelinde, Huizen",
+            "id": "82709F2D-F22F-441C-9E8E-82C60F4BBABB",
+            "name": "PP005569 - Zuidwal 44, Huizen",
+            "address": "44 Zuidwal, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
-            "power_kw": 13.0,
+            "power_kw": 11.0,
             "evse_ids": [
-              "NL*PCB*ETNLP034032*1",
-              "NL*PCB*ETNLP034032*2"
+              "NL*PCB*EPP005569*1",
+              "NL*PCB*EPP005569*2"
+            ]
+          },
+          {
+            "id": "D5898FF6-7231-4FD2-8467-12879051099B",
+            "name": "TNLP005910 - Bloemenweg 10, Huizen",
+            "address": "10 Bloemenweg, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 17.0,
+            "evse_ids": [
+              "NL*PCB*ETNLP005910*1",
+              "NL*PCB*ETNLP005910*2"
+            ]
+          },
+          {
+            "id": "0282693c-374c-4b7f-9ec8-d0e79df7f470",
+            "name": "TNLP015096 - Pythagoraspark 2, Huizen",
+            "address": "2 Pythagoraspark, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 11.0,
+            "evse_ids": [
+              "NL*TCB*EPP001512*1",
+              "NL*TCB*EPP001512*2"
+            ]
+          },
+          {
+            "id": "0282693c-374c-4b7f-9ec8-d0e79df7f470",
+            "name": "TNLP015096 - Pythagoraspark 2, Huizen",
+            "address": "2 Pythagoraspark, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 17.0,
+            "evse_ids": [
+              "NL*PCB*ETNLP015096*1",
+              "NL*PCB*ETNLP015096*2"
             ]
           }
         ]
@@ -188,39 +188,27 @@
         "count": 20,
         "examples": [
           {
-            "id": "1418",
-            "name": "Shell Recharge NL Zomerkade 90",
-            "address": "Zomerkade 90, Huizen",
+            "id": "1087",
+            "name": "Shell Recharge NL Westkade 152",
+            "address": "Westkade 152, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 22.0,
             "evse_ids": [
-              "NL*UB2*E10020704",
-              "NL*UB2*E10026198"
+              "NL*UB2*E10043103",
+              "NL*UB2*E10096939"
             ]
           },
           {
-            "id": "1588",
-            "name": "Shell Recharge NL Oostkade 56",
-            "address": "Oostkade 56, Huizen",
+            "id": "2419",
+            "name": "Shell Recharge NL Edelhert 2",
+            "address": "Edelhert 2, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
-            "power_kw": 11.0,
+            "power_kw": 22.0,
             "evse_ids": [
-              "NL*UB2*E10042328",
-              "NL*UB2*E10056227"
-            ]
-          },
-          {
-            "id": "522",
-            "name": "Shell Recharge NL Lage Laarderweg 21",
-            "address": "Lage Laarderweg 21, Huizen",
-            "connector": "Type 2",
-            "current_type": "AC",
-            "power_kw": 11.0,
-            "evse_ids": [
-              "NL*UB2*E592*1",
-              "NL*UB2*E592*2"
+              "NL*UB2*E10034545",
+              "NL*UB2*E10061470"
             ]
           },
           {
@@ -236,15 +224,27 @@
             ]
           },
           {
-            "id": "1003",
-            "name": "Shell Recharge NL Havenstraat 300",
-            "address": "Havenstraat 300, Huizen",
+            "id": "522",
+            "name": "Shell Recharge NL Lage Laarderweg 21",
+            "address": "Lage Laarderweg 21, Huizen",
+            "connector": "Type 2",
+            "current_type": "AC",
+            "power_kw": 11.0,
+            "evse_ids": [
+              "NL*UB2*E592*1",
+              "NL*UB2*E592*2"
+            ]
+          },
+          {
+            "id": "2378",
+            "name": "Shell Recharge NL Moeflon 31",
+            "address": "Moeflon 31, Huizen",
             "connector": "Type 2",
             "current_type": "AC",
             "power_kw": 22.0,
             "evse_ids": [
-              "NL*UB2*E10052133",
-              "NL*UB2*E10059829"
+              "NL*UB2*E10025806",
+              "NL*UB2*E10076049"
             ]
           }
         ]
@@ -253,89 +253,89 @@
     "sources": [
       {
         "id": "unknown",
-        "profiles": 129,
-        "pct": 64.8
+        "profiles": 130,
+        "pct": 66.3
       },
       {
         "id": "ndw",
-        "profiles": 70,
-        "pct": 35.2
+        "profiles": 66,
+        "pct": 33.7
       }
     ]
   },
   "data_quality": {
-    "high_quality_source_profiles": 70,
-    "high_quality_source_pct": 35.2,
-    "base_tariff_known_profiles": 70,
-    "base_tariff_known_pct": 35.2,
+    "high_quality_source_profiles": 66,
+    "high_quality_source_pct": 33.7,
+    "base_tariff_known_profiles": 66,
+    "base_tariff_known_pct": 33.7,
     "direct_priced_profiles": 44,
-    "direct_known_profiles": 54,
-    "direct_priced_pct_of_known": 81.5,
-    "complete_price_routes": 144,
-    "total_price_routes": 544,
-    "complete_price_routes_pct": 26.5
+    "direct_known_profiles": 55,
+    "direct_priced_pct_of_known": 80.0,
+    "complete_price_routes": 136,
+    "total_price_routes": 520,
+    "complete_price_routes_pct": 26.2
   },
   "quality_dimensions": {
     "profile_source_quality": [
       {
         "id": "high",
-        "count": 70,
-        "pct": 35.2
+        "count": 66,
+        "pct": 33.7
       },
       {
         "id": "medium",
-        "count": 129,
-        "pct": 64.8
+        "count": 130,
+        "pct": 66.3
       }
     ],
     "profile_price_specificity": [
       {
         "id": "connector",
-        "count": 70,
-        "pct": 35.2
+        "count": 66,
+        "pct": 33.7
       },
       {
         "id": "unknown",
-        "count": 129,
-        "pct": 64.8
+        "count": 130,
+        "pct": 66.3
       }
     ],
     "quote_cost_completeness": [
       {
         "id": "complete",
-        "count": 144,
-        "pct": 26.5
+        "count": 136,
+        "pct": 26.2
       },
       {
         "id": "partial",
-        "count": 400,
-        "pct": 73.5
+        "count": 384,
+        "pct": 73.8
       }
     ],
     "quote_decision_grade": [
       {
         "id": "reliable",
-        "count": 117,
-        "pct": 21.5
+        "count": 109,
+        "pct": 21.0
       },
       {
         "id": "indicative",
         "count": 27,
-        "pct": 5.0
+        "pct": 5.2
       },
       {
         "id": "exclude",
-        "count": 400,
-        "pct": 73.5
+        "count": 384,
+        "pct": 73.8
       }
     ]
   },
   "decision_reasons": [
     {
       "reason": "known_cost_component_not_modelled",
-      "count": 90,
-      "connector_profiles": 90,
-      "quote_occurrences": 400
+      "count": 86,
+      "connector_profiles": 86,
+      "quote_occurrences": 384
     },
     {
       "reason": "tariff_restrictions_bounded",
@@ -353,9 +353,9 @@
   "decision_blockers": [
     {
       "reason": "MSP_TARIFF_COMPONENTS_UNKNOWN",
-      "count": 90,
-      "connector_profiles": 90,
-      "quote_occurrences": 303
+      "count": 86,
+      "connector_profiles": 86,
+      "quote_occurrences": 287
     },
     {
       "reason": "TIME",
@@ -399,7 +399,7 @@
   },
   "pricing_rule_verification": {
     "mode": "daily_verified_fail_closed",
-    "checked_at": "2026-12-24T14:18:44.969166+00:00",
+    "checked_at": "2026-12-25T14:15:34.445485+00:00",
     "all_ok": false,
     "disabled_rules": [
       "anwb_free",
@@ -754,7 +754,7 @@
     ]
   },
   "freshness": {
-    "older_than_24h": 16,
+    "older_than_24h": 21,
     "older_than_7d": 10,
     "older_than_30d": 8,
     "missing_or_invalid_timestamp": 0,
@@ -768,7 +768,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-07-31T12:44:41Z",
-        "age_days": 146.1
+        "age_days": 147.1
       },
       {
         "id": "50cf8798-1841-4b66-8f8c-86c43af6dfea",
@@ -779,7 +779,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-07-31T14:36:10Z",
-        "age_days": 146.0
+        "age_days": 147.0
       },
       {
         "id": "7e0dfd1b-e2e7-46ff-bcff-53fb5c9af4bb",
@@ -790,7 +790,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-07-31T13:43:40Z",
-        "age_days": 146.0
+        "age_days": 147.0
       },
       {
         "id": "691343b7-cb61-4117-9d42-db44ceb4ba32",
@@ -801,7 +801,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T07:46:28Z",
-        "age_days": 143.3
+        "age_days": 144.3
       },
       {
         "id": "715d923d-4113-4e5a-8c20-7c41a9b78227",
@@ -812,7 +812,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T09:49:33Z",
-        "age_days": 143.2
+        "age_days": 144.2
       },
       {
         "id": "34843d4c-9b13-4531-baab-9fe02ea9adef",
@@ -823,7 +823,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T08:53:12Z",
-        "age_days": 143.2
+        "age_days": 144.2
       },
       {
         "id": "6c715014-aa5e-46e6-9aab-4da426e6b9f2",
@@ -834,7 +834,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T12:12:52Z",
-        "age_days": 143.1
+        "age_days": 144.1
       },
       {
         "id": "bf31193a-a87d-4be2-9d01-ee43886b92f4",
@@ -845,7 +845,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-08-03T10:50:26Z",
-        "age_days": 143.1
+        "age_days": 144.1
       },
       {
         "id": "ac590fb1ec1b22c7c9bb1ef73b09fa98",
@@ -856,7 +856,7 @@
           "UNKNOWN"
         ],
         "last_updated": "2026-12-03T14:05:36Z",
-        "age_days": 21.0
+        "age_days": 22.0
       },
       {
         "id": "91093682",
@@ -867,25 +867,42 @@
           "AVAILABLE"
         ],
         "last_updated": "2026-12-17T11:45:43Z",
-        "age_days": 7.1
+        "age_days": 8.1
       }
     ]
   },
   "potential_duplicates": {
-    "group_count": 10,
-    "location_records_in_groups": 24,
-    "possible_operator_transition_groups": 5,
+    "group_count": 8,
+    "location_records_in_groups": 21,
+    "possible_operator_transition_groups": 4,
     "groups": [
       {
         "address": "De Ruyterstraat 7, Huizen",
         "normalized_address": "de ruyterstraat 7, huizen",
-        "count": 2,
+        "count": 3,
         "operators": [
           "E-Flux by Road",
-          "Vattenfall InCharge"
+          "Vattenfall InCharge",
+          "Velian"
         ],
         "reason": "possible_operator_transition",
         "locations": [
+          {
+            "id": "91525500",
+            "name": "EQUANS De Ruyterstraat 7",
+            "operator": "Velian",
+            "party_id": "VLN",
+            "statuses": [
+              "AVAILABLE",
+              "CHARGING"
+            ],
+            "available": true,
+            "last_updated": "2026-12-24T15:19:08Z",
+            "evse_ids": [
+              "NLLMSE1234937483*1",
+              "NLLMSE1234937483*2"
+            ]
+          },
           {
             "id": "50cf8798-1841-4b66-8f8c-86c43af6dfea",
             "name": "De Ruyterstraat",
@@ -907,10 +924,10 @@
             "operator": "E-Flux by Road",
             "party_id": "EFL",
             "statuses": [
-              "CHARGING"
+              "AVAILABLE"
             ],
-            "available": false,
-            "last_updated": "2026-12-24T10:35:39.598Z",
+            "available": true,
+            "last_updated": "2026-12-25T08:16:36.107Z",
             "evse_ids": [
               "NL*EFL*EV3893250*C1",
               "NL*EFL*EV6652420*C1"
@@ -919,8 +936,8 @@
         ]
       },
       {
-        "address": "Salamander 2, Huizen",
-        "normalized_address": "salamander 2, huizen",
+        "address": "Driftweg 24, Huizen",
+        "normalized_address": "driftweg 24, huizen",
         "count": 2,
         "operators": [
           "Vattenfall InCharge",
@@ -929,124 +946,40 @@
         "reason": "possible_operator_transition",
         "locations": [
           {
-            "id": "91525630",
-            "name": "Velian Salamander 2",
-            "operator": "Velian",
-            "party_id": "VLN",
-            "statuses": [
-              "AVAILABLE"
-            ],
-            "available": true,
-            "last_updated": "2026-12-24T12:25:48Z",
-            "evse_ids": [
-              "NLLMSE1234937612*1",
-              "NLLMSE1234937612*2"
-            ]
-          },
-          {
-            "id": "6c715014-aa5e-46e6-9aab-4da426e6b9f2",
-            "name": "Salamander",
+            "id": "7e0dfd1b-e2e7-46ff-bcff-53fb5c9af4bb",
+            "name": "Driftweg",
             "operator": "Vattenfall InCharge",
             "party_id": "NUO",
             "statuses": [
               "UNKNOWN"
             ],
             "available": false,
-            "last_updated": "2026-08-03T12:12:52Z",
+            "last_updated": "2026-07-31T13:43:40Z",
             "evse_ids": [
-              "NL*NUO*EEVB*P1339398*1",
-              "NL*NUO*EEVB*P1339398*2"
-            ]
-          }
-        ]
-      },
-      {
-        "address": "Waterland 2, Huizen",
-        "normalized_address": "waterland 2, huizen",
-        "count": 2,
-        "operators": [
-          "Vattenfall InCharge",
-          "Velian"
-        ],
-        "reason": "possible_operator_transition",
-        "locations": [
-          {
-            "id": "91525484",
-            "name": "Velian Waterland 2",
-            "operator": "Velian",
-            "party_id": "VLN",
-            "statuses": [
-              "AVAILABLE"
-            ],
-            "available": true,
-            "last_updated": "2026-12-24T12:41:48Z",
-            "evse_ids": [
-              "NLLMSE1234937467*1",
-              "NLLMSE1234937467*2"
+              "NL*NUO*EEVB*P1523022*1",
+              "NL*NUO*EEVB*P1523022*2"
             ]
           },
           {
-            "id": "bf31193a-a87d-4be2-9d01-ee43886b92f4",
-            "name": "Waterland",
-            "operator": "Vattenfall InCharge",
-            "party_id": "NUO",
-            "statuses": [
-              "UNKNOWN"
-            ],
-            "available": false,
-            "last_updated": "2026-08-03T10:50:26Z",
-            "evse_ids": [
-              "NL*NUO*EEVB*P1512126*1",
-              "NL*NUO*EEVB*P1512126*2"
-            ]
-          }
-        ]
-      },
-      {
-        "address": "Westkade 359, Huizen",
-        "normalized_address": "westkade 359, huizen",
-        "count": 2,
-        "operators": [
-          "Vattenfall InCharge",
-          "Velian"
-        ],
-        "reason": "possible_operator_transition",
-        "locations": [
-          {
-            "id": "91525624",
-            "name": "Velian Westkade 359",
+            "id": "91525478",
+            "name": "Velian Driftweg 24",
             "operator": "Velian",
             "party_id": "VLN",
             "statuses": [
-              "AVAILABLE"
-            ],
-            "available": true,
-            "last_updated": "2026-12-24T08:45:44Z",
-            "evse_ids": [
-              "NLLMSE1234937606*1",
-              "NLLMSE1234937606*2"
-            ]
-          },
-          {
-            "id": "34843d4c-9b13-4531-baab-9fe02ea9adef",
-            "name": "Westkade",
-            "operator": "Vattenfall InCharge",
-            "party_id": "NUO",
-            "statuses": [
-              "UNKNOWN"
+              "CHARGING"
             ],
             "available": false,
-            "last_updated": "2026-08-03T08:53:12Z",
+            "last_updated": "2026-12-25T14:10:46Z",
             "evse_ids": [
-              "NL*NUO*EEVB*P1339393*1",
-              "NL*NUO*EEVB*P1339393*2"
+              "NLLMSE1234937461*1",
+              "NLLMSE1234937461*2"
             ]
           }
         ]
       },
       {
-        "address": "Zenderlaan 11, Huizen",
-        "normalized_address": "zenderlaan 11, huizen",
+        "address": "Eierlanden 93, Huizen",
+        "normalized_address": "eierlanden 93, huizen",
         "count": 2,
         "operators": [
           "Vattenfall InCharge",
@@ -1055,8 +988,8 @@
         "reason": "possible_operator_transition",
         "locations": [
           {
-            "id": "91591168",
-            "name": "Velian Zenderlaan 11",
+            "id": "91525435",
+            "name": "Velian Eierlanden 93",
             "operator": "Velian",
             "party_id": "VLN",
             "statuses": [
@@ -1064,25 +997,68 @@
               "CHARGING"
             ],
             "available": true,
-            "last_updated": "2026-12-24T13:14:43Z",
+            "last_updated": "2026-12-25T13:15:54Z",
             "evse_ids": [
-              "NLLMSE1234946574*1",
-              "NLLMSE1234946574*2"
+              "NLLMSE1234937418*1",
+              "NLLMSE1234937418*2"
             ]
           },
           {
-            "id": "ac590fb1ec1b22c7c9bb1ef73b09fa98",
-            "name": "Zenderlaan 11",
+            "id": "715d923d-4113-4e5a-8c20-7c41a9b78227",
+            "name": "Eierlanden",
             "operator": "Vattenfall InCharge",
             "party_id": "NUO",
             "statuses": [
               "UNKNOWN"
             ],
             "available": false,
-            "last_updated": "2026-12-03T14:05:36Z",
+            "last_updated": "2026-08-03T09:49:33Z",
             "evse_ids": [
-              "NL*NUO*EEVO*0000490*1",
-              "NL*NUO*EEVO*0000490*2"
+              "NL*NUO*EEVB*P1512151*1",
+              "NL*NUO*EEVB*P1512151*2"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "Zomerkade 290, Huizen",
+        "normalized_address": "zomerkade 290, huizen",
+        "count": 2,
+        "operators": [
+          "Vattenfall InCharge",
+          "Velian"
+        ],
+        "reason": "possible_operator_transition",
+        "locations": [
+          {
+            "id": "91525631",
+            "name": "Velian Zomerkade 290",
+            "operator": "Velian",
+            "party_id": "VLN",
+            "statuses": [
+              "AVAILABLE",
+              "CHARGING"
+            ],
+            "available": true,
+            "last_updated": "2026-12-25T11:01:22Z",
+            "evse_ids": [
+              "NLLMSE1234937613*1",
+              "NLLMSE1234937613*2"
+            ]
+          },
+          {
+            "id": "691343b7-cb61-4117-9d42-db44ceb4ba32",
+            "name": "Zomerkade",
+            "operator": "Vattenfall InCharge",
+            "party_id": "NUO",
+            "statuses": [
+              "UNKNOWN"
+            ],
+            "available": false,
+            "last_updated": "2026-08-03T07:46:28Z",
+            "evse_ids": [
+              "NL*NUO*EEVB*P1339399*1",
+              "NL*NUO*EEVB*P1339399*2"
             ]
           }
         ]
@@ -1107,7 +1083,7 @@
               "OUTOFORDER"
             ],
             "available": true,
-            "last_updated": "2026-12-24T13:43:54Z",
+            "last_updated": "2026-12-25T00:22:53Z",
             "evse_ids": [
               "NL*LDL*E00000339",
               "NL*LDL*E00000340",
@@ -1127,7 +1103,7 @@
               "CHARGING"
             ],
             "available": true,
-            "last_updated": "2026-12-23T22:45:13Z",
+            "last_updated": "2026-12-24T11:37:15Z",
             "evse_ids": [
               "NL*LDL*E00000375",
               "NL*LDL*E00000376",
@@ -1158,36 +1134,15 @@
             ]
           },
           {
-            "id": "ac59540f-e440-435f-9501-bb4b13f20767",
-            "name": "Huizen - Havenstraat",
-            "operator": "Lidl",
-            "party_id": "LDL",
-            "statuses": [
-              "AVAILABLE",
-              "CHARGING"
-            ],
-            "available": true,
-            "last_updated": "2026-12-24T12:06:05Z",
-            "evse_ids": [
-              "NL*LDL*E00000510",
-              "NL*LDL*E00000511",
-              "NL*LDL*E00000512",
-              "NL*LDL*E00000513",
-              "NL*LDL*E00000514",
-              "NL*LDL*E00000515"
-            ]
-          },
-          {
             "id": "4098a9cf-170b-4c0e-aecc-1bf619487567",
             "name": "LNL01EVCP15",
             "operator": "Lidl",
             "party_id": "LDL",
             "statuses": [
-              "AVAILABLE",
-              "CHARGING"
+              "AVAILABLE"
             ],
             "available": true,
-            "last_updated": "2026-12-24T12:05:09Z",
+            "last_updated": "2026-12-24T17:08:26Z",
             "evse_ids": [
               "NL*LDL*E00000352",
               "NL*LDL*E00000366",
@@ -1195,6 +1150,25 @@
               "NL*LDL*E00000856",
               "NL*LDL*E00000859",
               "NL*LDL*E00000860"
+            ]
+          },
+          {
+            "id": "ac59540f-e440-435f-9501-bb4b13f20767",
+            "name": "Huizen - Havenstraat",
+            "operator": "Lidl",
+            "party_id": "LDL",
+            "statuses": [
+              "AVAILABLE"
+            ],
+            "available": true,
+            "last_updated": "2026-12-24T14:41:33Z",
+            "evse_ids": [
+              "NL*LDL*E00000510",
+              "NL*LDL*E00000511",
+              "NL*LDL*E00000512",
+              "NL*LDL*E00000513",
+              "NL*LDL*E00000514",
+              "NL*LDL*E00000515"
             ]
           }
         ]
@@ -1218,7 +1192,7 @@
               "INOPERATIVE"
             ],
             "available": true,
-            "last_updated": "2026-12-24T13:55:15Z",
+            "last_updated": "2026-12-25T12:38:22Z",
             "evse_ids": [
               "NL*LDL*E00000148",
               "NL*LDL*E00000149",
@@ -1252,7 +1226,7 @@
               "INOPERATIVE"
             ],
             "available": true,
-            "last_updated": "2026-12-24T08:42:55Z",
+            "last_updated": "2026-12-25T06:00:40Z",
             "evse_ids": [
               "NL*LDL*E00000286",
               "NL*LDL*E00000288"
@@ -1275,10 +1249,11 @@
             "operator": "TotalEnergies",
             "party_id": "TCB",
             "statuses": [
-              "AVAILABLE"
+              "AVAILABLE",
+              "CHARGING"
             ],
             "available": true,
-            "last_updated": "2026-12-24T00:48:02Z",
+            "last_updated": "2026-12-25T14:12:24Z",
             "evse_ids": [
               "NL*PCB*ETNLP007370*1",
               "NL*PCB*ETNLP007370*2"
@@ -1293,7 +1268,7 @@
               "UNKNOWN"
             ],
             "available": false,
-            "last_updated": "2026-12-23T23:30:42Z",
+            "last_updated": "2026-12-24T23:31:12Z",
             "evse_ids": [
               "NL*TCB*EPP002058*1",
               "NL*TCB*EPP002058*2"
@@ -1344,48 +1319,6 @@
             ]
           }
         ]
-      },
-      {
-        "address": "Mastspoor 3, Huizen",
-        "normalized_address": "mastspoor 3, huizen",
-        "count": 2,
-        "operators": [
-          "Vattenfall InCharge",
-          "Velian"
-        ],
-        "reason": "multiple_operators_same_address",
-        "locations": [
-          {
-            "id": "74ac2267-f060-4c21-a3fd-483702b00a19",
-            "name": "Mastspoor",
-            "operator": "Vattenfall InCharge",
-            "party_id": "NUO",
-            "statuses": [
-              "UNKNOWN"
-            ],
-            "available": false,
-            "last_updated": "2026-07-31T12:44:41Z",
-            "evse_ids": [
-              "NL*NUO*EEVB*P1418171*1",
-              "NL*NUO*EEVB*P1418171*2"
-            ]
-          },
-          {
-            "id": "91525550",
-            "name": "Velian Mastspoor 3",
-            "operator": "Velian",
-            "party_id": "VLN",
-            "statuses": [
-              "AVAILABLE"
-            ],
-            "available": true,
-            "last_updated": "2026-12-23T13:50:13Z",
-            "evse_ids": [
-              "NLLMSE1234937533*1",
-              "NLLMSE1234937533*2"
-            ]
-          }
-        ]
       }
     ]
   },
@@ -1393,19 +1326,19 @@
     "ok": true,
     "mismatches": [],
     "recomputed_stats": {
-      "total": 182,
-      "connector_profiles": 199,
-      "available_snapshot": 147,
-      "comparison_ready": 50,
-      "decision_ready": 41,
+      "total": 179,
+      "connector_profiles": 196,
+      "available_snapshot": 142,
+      "comparison_ready": 46,
+      "decision_ready": 37,
       "indicative_only": 9,
-      "insufficient": 132,
-      "fully_reliable": 41,
-      "unknown_base_rate": 129,
+      "insufficient": 133,
+      "fully_reliable": 37,
+      "unknown_base_rate": 130,
       "adhoc_priced": 44,
       "adhoc_priced_ndw": 24,
       "adhoc_priced_official": 20,
-      "direct_payment_known": 54,
+      "direct_payment_known": 55,
       "msp_quotes_official": 80
     }
   },
@@ -1426,13 +1359,13 @@
       "severity": "high",
       "category": "decision_quality",
       "title": "Connectorprofielen met onvoldoende informatie voor vergelijking",
-      "count": 147
+      "count": 148
     },
     {
       "severity": "medium",
       "category": "direct_payment",
       "title": "Direct betalen bekend maar nog niet geprijsd",
-      "count": 10
+      "count": 11
     },
     {
       "severity": "medium",
@@ -1444,13 +1377,13 @@
       "severity": "medium",
       "category": "base_tariff",
       "title": "Connectorprofielen zonder CPO-basistarief",
-      "count": 129
+      "count": 130
     },
     {
       "severity": "medium",
       "category": "cost_completeness",
       "title": "Prijsroutes met bekende maar nog niet volledig gemodelleerde kosten",
-      "count": 400
+      "count": 384
     },
     {
       "severity": "medium",
@@ -1462,7 +1395,7 @@
       "severity": "medium",
       "category": "multi_record",
       "title": "Adresgroepen met een operatorovergangssignaal [geen automatische deduplicatie]",
-      "count": 5
+      "count": 4
     }
   ]
 }
